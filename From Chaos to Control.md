@@ -1,7 +1,7 @@
-# From Chaos to Control: Centralizing GitHub Security Across 500+ Orgs
+# From Chaos to Control: Centralizing GitHub Advanced Security Across 100+ Orgs
 
 ## Introduction
-During our latest project with an Australian financial institution, we faced a recurring challenge: rolling out consistent security settings efficiently across more than 500 GitHub organizations. Without a centralized security management role, we had to rely on a mix of automation and temporary workarounds, introducing friction and potential gaps.
+During our latest project with a global institution, we faced a recurring challenge: rolling out consistent security settings efficiently across more than 100 GitHub organizations. Without a centralized security management role, we had to rely on a mix of automation and temporary workarounds, introducing friction and potential gaps.
 
 ## The "Before" Problem
 Managing CodeQL, secret scanning, and Dependabot at scale, we ran into familiar pain points:
@@ -44,7 +44,7 @@ With these capabilities, we reshaped how we manage security settings at the ente
 Since adopting enterprise teams and the ESM role, we’ve:
 - Streamlined security configuration rollouts by removing per-org manual steps.
 - Reduced token management complexity and risk.
-- Improved consistency and compliance across 500+ organizations.
+- Improved consistency and compliance across 100+ organizations.
 - Gained enterprise-wide visibility into security posture and alerts.
 
 ## Resources
